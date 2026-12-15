@@ -1,0 +1,3 @@
+[2026-12-15 11:59:35] Cihaz Ekleme: Salon Lambasi sisteme eklendi.
+[2026-12-15 11:59:35] Cihaz Ekleme: Salon Klimasi sisteme eklendi.
+[2026-12-15 11:59:35] Cihaz Ekleme: Ana Kapi Guvenlik sisteme eklendi.
